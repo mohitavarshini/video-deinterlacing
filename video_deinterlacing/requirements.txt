@@ -1,0 +1,9 @@
+numpy>=1.24
+opencv-python>=4.8
+scikit-image>=0.21
+matplotlib>=3.7
+pandas>=2.0
+# PyTorch: install the build that matches your machine from https://pytorch.org/get-started/locally/
+# CPU example:   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# CUDA example:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
